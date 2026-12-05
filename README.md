@@ -20,5 +20,7 @@ If Gtube helps you, you can [donate with PayPal](https://www.paypal.com/donate/?
 
 ---
 
-Made by Syed Ali Hamza. © 2026 Syed Ali Hamza. All rights reserved.
-This repository only hosts app releases; the source code is private.
+Made by Syed Ali Hamza.
+This repository only hosts app releases.
+
+Gtube plays video with [mpv](https://mpv.io) and [FFmpeg](https://ffmpeg.org) through [MPVKit](https://github.com/mpvkit/MPVKit) (LGPL 2.1 or later, used unmodified).
